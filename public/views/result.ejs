@@ -1,0 +1,8 @@
+<%- include('partials/header', { title, imgUrl }) %>
+<h2>Your BMI Result</h2>
+<div class="result-box">
+	<p><strong>BMI:</strong> <%= bmi %></p>
+	<p><strong>Category:</strong> <%= result %></p>
+</div>
+<a href="/" class="btn">Back to Home</a>
+<%- include('partials/footer') %>
